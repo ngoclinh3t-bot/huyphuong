@@ -1,0 +1,35 @@
+skeleton.png
+	size: 3000, 3000
+	filter: Linear, Linear
+	pma: true
+con dau
+	bounds: 964, 2774, 215, 224
+pbi-duoi
+	bounds: 2278, 487, 720, 1072
+	offsets: 0, 0, 720, 1093
+pbi-open
+	bounds: 149, 153, 1931, 1092
+pbi-open2
+	bounds: 1465, 1067, 1931, 1092
+	rotate: 90
+pbi-open3
+	bounds: 371, 1067, 1931, 1092
+	rotate: 90
+rem1
+	bounds: 2, 1398, 368, 1600
+	offsets: 0, 0, 373, 1600
+shadow
+	bounds: 2463, 2278, 720, 511
+	offsets: 1, 30, 722, 556
+	rotate: 90
+
+skeleton_2.png
+	size: 1604, 1604
+	filter: Linear, Linear
+	pma: true
+rem2
+	bounds: 2, 2, 409, 1600
+	offsets: 3, 0, 412, 1600
+shadow2
+	bounds: 413, 747, 720, 855
+	offsets: 1, 48, 722, 904
